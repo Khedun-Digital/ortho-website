@@ -18,7 +18,7 @@ Use **Previous / Next**, the chapter menu, or **Left / Right** arrow keys. Indiv
 
 ## GitHub Pages setup
 
-The publishing source is intended to be `main` → `/docs`. The `docs/.nojekyll` file is present. GitHub Pages serves `docs/index.html` at `https://khedun-digital.github.io/ortho-website/` once deployment is enabled and complete.
+GitHub Pages publishes `main` → `/docs` at **https://khedun-digital.github.io/ortho-website/**. The `docs/.nojekyll` file is present. The repository is public because its current GitHub plan does not support Pages for a private repository.
 
 All navigation uses URL hashes and relative asset paths.
 
