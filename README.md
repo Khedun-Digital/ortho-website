@@ -1,0 +1,44 @@
+# Adult tibial shaft fractures — teaching site
+
+A 16-slide, case-led teaching presentation for interns and medical officers by Kyle Bryce Khedun. Intended live teaching time: 20–25 minutes. Each slide has speaker notes; the core notes are designed for discussion rather than reading verbatim. The presentation also works as a self-paced mobile site.
+
+## Local preview
+
+From the repository root, preview the same repository subpath GitHub Pages will use:
+
+```sh
+mkdir -p /tmp/ortho-pages-preview
+ln -s "$PWD/docs" /tmp/ortho-pages-preview/ortho-website
+python3 -m http.server 8000 --directory /tmp/ortho-pages-preview
+```
+
+Open `http://localhost:8000/ortho-website/`. Assets use relative paths, so the site works below the GitHub Pages repository URL. It has no backend or runtime network requests; the viewer dependency, GLBs and images are local.
+
+Use **Previous / Next**, the chapter menu, or **Left / Right** arrow keys. Individual slides have direct URLs such as `docs/#slide=limb-threats`. Speaker notes start closed. Open `docs/?print=1` (also linked in the chapter menu) to read or print every slide with its notes and static 3D fallbacks. Browser printing from a slide also expands the full deck. For self-paced review, the notes include dated source links.
+
+## GitHub Pages setup
+
+The publishing source is intended to be `main` → `/docs`. The `docs/.nojekyll` file is present. GitHub Pages serves `docs/index.html` at `https://khedun-digital.github.io/ortho-website/` once deployment is enabled and complete.
+
+All navigation uses URL hashes and relative asset paths.
+
+## Models and reproducibility
+
+The normal model combines licensed BodyParts3D release 4.0 left tibia and fibula source OBJs. The five selectable fracture models—transverse, oblique, spiral, wedge and segmental—are **Illustrative 3D models** cut from that normal anatomy. They are not CT-derived. The spiral is a simplified oblique/rotational approximation and needs clinician review, as do the wedge geometry and diagram labels. All six GLBs and labelled PNG fallbacks are checked into `docs/assets/models/`.
+
+To regenerate:
+
+```sh
+python3 -m pip install trimesh numpy matplotlib pillow shapely
+python3 tools/build_models.py
+```
+
+See [ASSET_CREDITS.md](ASSET_CREDITS.md) for per-file provenance, licences, modifications and the clinical image review.
+
+## Clinical scope and review
+
+Clinical notes link AO/OTA 2018, AO Surgery Reference, BOASt 2017/2025/2026, NICE NG37, the South African Adult Hospital STG/EML updated September 2026, and a 2021 review on posterior malleolar injury. BOASt and NICE are UK guidance, not South African local policy. The facility-specific open-fracture antimicrobial protocol was unavailable. Drug choice, dose, interval, duration, allergy substitutions and renal adjustments require local confirmation. No fixed post-realignment follow-up imaging interval is asserted.
+
+Kyle Bryce Khedun should review all clinical wording, model geometry and the compartment schematic before presenting. The opening radiograph's source does not certify projection, laterality or acquisition timing, and its low resolution limits detailed fracture classification. The motorbike vignette is explicitly fictional and separate from that image.
+
+The five 3D patterns do not have individual, case-matched radiographs in this build. The one included two-view composite is an independent example. Other candidates were excluded because of visible identifiers or paediatric anatomy; see the asset review log.
