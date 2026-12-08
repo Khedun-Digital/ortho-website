@@ -1,6 +1,6 @@
 # Adult tibial shaft fractures — teaching site
 
-A 16-slide, case-led teaching presentation for interns and medical officers by Kyle Bryce Khedun. Intended live teaching time: 20–25 minutes. Each slide has speaker notes; the core notes are designed for discussion rather than reading verbatim. The presentation also works as a self-paced mobile site.
+A 16-slide, case-led teaching presentation for interns and medical officers by Kyle Bryce Khedun. Intended live teaching time: 20–25 minutes. The presentation also works as a self-paced mobile site.
 
 ## Local preview
 
@@ -14,7 +14,7 @@ python3 -m http.server 8000 --directory /tmp/ortho-pages-preview
 
 Open `http://localhost:8000/ortho-website/`. Assets use relative paths, so the site works below the GitHub Pages repository URL. It has no backend or runtime network requests; the viewer dependency, GLBs and images are local.
 
-Use **Previous / Next**, the chapter menu, or **Left / Right** arrow keys. Individual slides have direct URLs such as `docs/#slide=limb-threats`. Speaker notes start closed. Open `docs/?print=1` (also linked in the chapter menu) to read or print every slide with its notes and static 3D fallbacks. Browser printing from a slide also expands the full deck. For self-paced review, the notes include dated source links.
+Use **Previous / Next**, the chapter menu, or **Left / Right** arrow keys. Individual slides have direct URLs such as `docs/#slide=limb-threats`. Open `docs/?print=1` (also linked in the chapter menu) to print every slide with static 3D fallbacks. Browser printing from a slide also expands the full deck.
 
 ## GitHub Pages setup
 
@@ -37,7 +37,7 @@ See [ASSET_CREDITS.md](ASSET_CREDITS.md) for per-file provenance, licences, modi
 
 ## Clinical scope and review
 
-Clinical notes link AO/OTA 2018, AO Surgery Reference, BOASt 2017/2025/2026, NICE NG37, the South African Adult Hospital STG/EML updated September 2026, and a 2021 review on posterior malleolar injury. BOASt and NICE are UK guidance, not South African local policy. The facility-specific open-fracture antimicrobial protocol was unavailable. Drug choice, dose, interval, duration, allergy substitutions and renal adjustments require local confirmation. No fixed post-realignment follow-up imaging interval is asserted.
+Clinical sources include AO/OTA 2018, AO Surgery Reference, BOASt 2017/2025/2026, NICE NG37, the South African Adult Hospital STG/EML updated September 2026, and a 2021 review on posterior malleolar injury. BOASt and NICE are UK guidance, not South African local policy. The facility-specific open-fracture antimicrobial protocol was unavailable. Drug choice, dose, interval, duration, allergy substitutions and renal adjustments require local confirmation. No fixed post-realignment follow-up imaging interval is asserted.
 
 Kyle Bryce Khedun should review all clinical wording, model geometry and the compartment schematic before presenting. The opening radiograph's source does not certify projection, laterality or acquisition timing, and its low resolution limits detailed fracture classification. The motorbike vignette is explicitly fictional and separate from that image.
 
