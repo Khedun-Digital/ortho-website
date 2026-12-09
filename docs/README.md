@@ -1,3 +1,5 @@
+**Subversion 2.1 — 9 December 2026:** Removed annotation overlays and controls from the radiographs on slides 2 and 9; removed the illustrated model box from slide 14.
+
 # Adult tibial shaft fractures — teaching site
 
 A 16-slide, case-led teaching presentation for interns and medical officers by Kyle Bryce Khedun. Intended live teaching time: 20–25 minutes. The presentation also works as a self-paced mobile site.
