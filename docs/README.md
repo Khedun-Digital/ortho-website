@@ -1,3 +1,5 @@
+**Subversion 2.1 — 9 December 2026:** Removed annotation overlays and controls from the radiographs on slides 2 and 9; removed the illustrated model box from slide 14.
+
 # Adult tibial shaft fractures — teaching site
 
 A 16-slide, case-led teaching presentation for interns and medical officers by Kyle Bryce Khedun. Intended live teaching time: 20–25 minutes. The presentation also works as a self-paced mobile site.
@@ -24,7 +26,7 @@ All navigation uses URL hashes and relative asset paths.
 
 ## Models and reproducibility
 
-The normal model combines licensed BodyParts3D release 4.0 left tibia and fibula source OBJs. The five selectable fracture models—transverse, oblique, spiral, wedge and segmental—are **Illustrative 3D models** cut from that normal anatomy. They are not CT-derived. The spiral is a simplified oblique/rotational approximation and needs clinician review, as do the wedge geometry and diagram labels. All six GLBs and labelled PNG fallbacks are checked into `docs/assets/models/`.
+The normal model combines licensed BodyParts3D release 4.0 left tibia and fibula source OBJs. The five selectable fracture models—transverse, oblique, spiral, wedge and segmental—are **Illustrative 3D models** cut from that normal anatomy. They are not CT-derived. The revised spiral has a curved cut edge but remains a schematic approximation and needs clinician review, as do the wedge geometry and diagram labels. All six GLBs and labelled PNG fallbacks are checked into `docs/assets/models/`.
 
 To regenerate:
 
