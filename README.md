@@ -1,3 +1,8 @@
+## Release history
+
+- **v2.1 (9 December 2026):** Removed X-ray annotation controls and overlays on slides 2 and 9, and the illustrated model box on slide 14.
+- **v2.2 (9 December 2026):** Refined the visual system with one teal accent, neutral surfaces, clearer typography, and more spacing.
+
 # Adult tibial shaft fractures — teaching site
 
 A 16-slide, case-led teaching presentation for interns and medical officers by Kyle Bryce Khedun. Intended live teaching time: 20–25 minutes. The presentation also works as a self-paced mobile site. Presenter notes are supplied separately as a [printable PDF](output/pdf/Adult-tibial-shaft-fractures-speaker-notes.pdf) and [editable Markdown](speaker-notes.md); neither is served by the website.
@@ -18,9 +23,7 @@ Use **Previous / Next**, the chapter menu, or **Left / Right** arrow keys. Indiv
 
 ## GitHub Pages setup
 
-GitHub Pages publishes `main` → `/docs` at **https://khedun-digital.github.io/ortho-website/**. The `docs/.nojekyll` file is present. The repository is public because its current GitHub plan does not support Pages for a private repository.
-
-All navigation uses URL hashes and relative asset paths.
+GitHub Pages publishes the `pages-preview` branch. The preserved v1 site remains at **https://khedun-digital.github.io/ortho-website/**. Preview builds are available at **/version-2/**, **/version-2-1/**, and **/version-2-2/** under that address. Source branches are `version-2`, `version-2.1`, and `version-2.2`; `main` and `version-1` remain the v1 source. All navigation uses URL hashes and relative asset paths.
 
 ## Models and reproducibility
 

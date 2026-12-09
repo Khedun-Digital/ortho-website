@@ -1,3 +1,5 @@
+**Subversion 2.2 — 9 December 2026:** Refined the presentation with a warm neutral reading surface, one restrained teal accent, more generous spacing, clearer type hierarchy, and simpler controls.
+
 **Subversion 2.1 — 9 December 2026:** Removed annotation overlays and controls from the radiographs on slides 2 and 9; removed the illustrated model box from slide 14.
 
 # Adult tibial shaft fractures — teaching site
@@ -20,9 +22,7 @@ Use **Previous / Next**, the chapter menu, or **Left / Right** arrow keys. Indiv
 
 ## GitHub Pages setup
 
-GitHub Pages publishes `main` → `/docs` at **https://khedun-digital.github.io/ortho-website/**. The `docs/.nojekyll` file is present. The repository is public because its current GitHub plan does not support Pages for a private repository.
-
-All navigation uses URL hashes and relative asset paths.
+GitHub Pages publishes the `pages-preview` branch. The preserved v1 site remains at **https://khedun-digital.github.io/ortho-website/**. Preview builds are available at **/version-2/**, **/version-2-1/**, and **/version-2-2/** under that address. Source branches are `version-2`, `version-2.1`, and `version-2.2`; `main` and `version-1` remain the v1 source. All navigation uses URL hashes and relative asset paths.
 
 ## Models and reproducibility
 
