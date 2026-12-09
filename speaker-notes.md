@@ -41,9 +41,9 @@ Ask a learner to identify knee and ankle, then point to proximal, middle and dis
 
 ## Slide 04 - Four compartments. Four sets of clues.
 
-*Anatomy | Original schematic · left leg at mid-shaft · viewed from proximal toward ankle*
+*Anatomy | Supplied axial illustration · lower leg at mid-shaft*
 
-Use the diagram as a clinical map, not a dissection image. Name its side, level and viewing direction: left mid-leg, looking distally from the knee. The tibia is anteromedial, fibula lateral, and four osteofascial spaces surround them. Ask learners which nerve and movement they would test for each compartment. Deep peroneal: first dorsal web space and great-toe extension or ankle dorsiflexion. Superficial peroneal: dorsal foot sensation and eversion. Tibial nerve: plantar sensation and toe flexion. Vascular findings belong in a separate documented perfusion exam. Pain on passive stretch can be an early clue but neither it nor a single benign exam rules out evolving compartment syndrome. If the exam is unreliable, senior review and pressure monitoring may be needed.
+Use the supplied illustration as a teaching aid, not a dissection or surgical map. It places the tibia anterior-medially, fibula laterally, and shows the four osteofascial compartments with muscle groups and major neurovascular structures. The drawing is oriented with anterior at the top; verify its laterality and level before making side-specific claims. Ask learners which movement and sensory territory they would test for each named nerve. Deep peroneal: first dorsal web space and great-toe extension or ankle dorsiflexion. Superficial peroneal: dorsal foot sensation and eversion. Tibial nerve: plantar sensation and toe flexion. Document perfusion separately. Pain on passive stretch can be an early clue, but a single benign exam does not rule out evolving compartment syndrome. Some small cutaneous nerve labels in the supplied image are unclear or nonstandard; verify them before teaching.
 
 ### Sources
 
@@ -54,7 +54,7 @@ Use the diagram as a clinical map, not a dissection image. Name its side, level 
 
 *Morphology | Select and rotate six left-sided models · fracture variants are illustrative*
 
-Teach the 2018 AO/OTA 42 shaft pattern hierarchy rather than treating the code as a diagnosis. A is simple: spiral A1, oblique A2 and transverse A3. B is a wedge where one or more intermediate pieces leave potential contact between main fragments after reduction; the intact wedge example here is B2. C is multifragmentary; an intact segmental intermediate section is C2. A separate, free intermediate segment is not simply a wedge. The actual lines are simplified teaching cuts from licensed normal bone meshes, so clinical shape and subtype should be reviewed before formal teaching. Rotate spiral to its oblique view; the 3D seam is a schematic approximation of a spiral fracture, not a patient-specific injury. Do not classify the opening radiograph to these exact groups from its limited views.
+Teach the 2018 AO/OTA 42 shaft pattern hierarchy rather than treating the code as a diagnosis. A is simple: spiral A1, oblique A2 and transverse A3. B is a wedge where one or more intermediate pieces leave potential contact between main fragments after reduction; the intact wedge example here is B2. C is multifragmentary; an intact segmental intermediate section is C2. A separate, free intermediate segment is not simply a wedge. The actual lines are simplified teaching cuts from licensed normal bone meshes, so clinical shape and subtype should be reviewed before formal teaching. Rotate spiral to its oblique view; the revised curved cut edge is a schematic approximation of a spiral fracture, not a patient-specific injury. Do not classify the opening radiograph to these exact groups from its limited views.
 
 ### Further discussion
 

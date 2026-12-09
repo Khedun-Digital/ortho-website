@@ -43,22 +43,19 @@ def transform(mesh,shift=(0,0,0),rot=0):
     m.vertices=np.column_stack(((v[:,0]-x0)*scale,(v[:,2]-z0)*scale,(y0-v[:,1])*scale))
     return m
 
-def path_tube(points,radius=.002):
-    pieces=[]
-    for a,b in zip(points[:-1],points[1:]):
-        vec=b-a;length=np.linalg.norm(vec)
-        if length<1e-8:continue
-        cyl=trimesh.creation.cylinder(radius=radius,height=length,sections=6)
-        cyl.apply_transform(trimesh.geometry.align_vectors([0,0,1],vec))
-        cyl.apply_translation((a+b)/2)
-        pieces.append(cyl)
-    return trimesh.util.concatenate(pieces)
+def curve_spiral_edge(mesh,centre=(80,-90),height=185,amplitude=23):
+    """Bend a shared cut edge around the cortex without detached line geometry.
 
-# A visible helical surface trace makes the simplified spiral variant legible.
-# The bone separation beneath it remains an oblique schematic cut, not a true
-# helicoidal fracture surface; this limitation is disclosed in the credits.
-theta=np.linspace(-np.pi, np.pi, 80)
-spiral_trace=path_tube(np.column_stack((78+9*np.cos(theta),-89+9*np.sin(theta),185+55*theta/(2*np.pi))),radius=1.1)
+    The bend tapers into the intact shaft. This is an illustrative curved
+    fracture approximation, not a patient-derived helical surface.
+    """
+    m=mesh.copy()
+    v=m.vertices.copy()
+    theta=np.arctan2(v[:,0]-centre[0],-(v[:,1]-centre[1]))
+    taper=np.exp(-((v[:,2]-height)/85)**2)
+    v[:,2]+=amplitude*np.sin(theta)*taper
+    m.vertices=v
+    return m
 
 def render(name,parts):
     scene=trimesh.Scene()
@@ -92,7 +89,7 @@ render('normal',base)
 patterns={
  'transverse':[(cut(tibia,185,0,True),(0,0,3),0,bone),(cut(tibia,185,0,False),(7,0,-4),0,bone)],
  'oblique':[(cut(tibia,185,.55,True),(0,0,3),0,bone),(cut(tibia,185,.55,False),(7,0,-4),0,bone)],
-    'spiral':[(cut(tibia,185,.22,True),(0,0,3),0,bone),(cut(tibia,185,.22,False),(7,0,-4),8,bone),(spiral_trace,(0,0,0),0,accent)],
+ 'spiral':[(curve_spiral_edge(cut(tibia,185,0,True)),(0,0,3),0,bone),(curve_spiral_edge(cut(tibia,185,0,False)),(3,0,-4),0,bone)],
  'wedge':[(cut(tibia,194,-.45,True),(0,0,2),0,bone),(cut(cut(tibia,194,-.45,False),170,.6,True),(12,0,0),0,accent),(cut(tibia,170,.6,False),(3,0,-3),0,bone)],
  'segmental':[(cut(tibia,235,0,True),(0,0,3),0,bone),(cut(cut(tibia,235,0,False),145,0,True),(8,0,0),0,accent),(cut(tibia,145,0,False),(3,0,-3),0,bone)]
 }

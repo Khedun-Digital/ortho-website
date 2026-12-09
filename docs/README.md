@@ -24,7 +24,7 @@ All navigation uses URL hashes and relative asset paths.
 
 ## Models and reproducibility
 
-The normal model combines licensed BodyParts3D release 4.0 left tibia and fibula source OBJs. The five selectable fracture models—transverse, oblique, spiral, wedge and segmental—are **Illustrative 3D models** cut from that normal anatomy. They are not CT-derived. The spiral is a simplified oblique/rotational approximation and needs clinician review, as do the wedge geometry and diagram labels. All six GLBs and labelled PNG fallbacks are checked into `docs/assets/models/`.
+The normal model combines licensed BodyParts3D release 4.0 left tibia and fibula source OBJs. The five selectable fracture models—transverse, oblique, spiral, wedge and segmental—are **Illustrative 3D models** cut from that normal anatomy. They are not CT-derived. The revised spiral has a curved cut edge but remains a schematic approximation and needs clinician review, as do the wedge geometry and diagram labels. All six GLBs and labelled PNG fallbacks are checked into `docs/assets/models/`.
 
 To regenerate:
 

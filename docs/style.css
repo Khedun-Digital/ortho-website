@@ -4,3 +4,24 @@
 @media screen{body.print-preview .hero-cards div,body.print-preview .anatomy-list li,body.print-preview .keyline{background:#eef4f2;color:#142c36;border-color:#a8bec3}body.print-preview .image-tools,body.print-preview .camera-controls,body.print-preview .pattern-controls,body.print-preview .reveal-button,body.print-preview .copy-button{display:none}}
 @media print{.hero-cards div,.anatomy-list li,.keyline{background:#fff!important;color:#111!important;border:1px solid #888!important}}
 .credit-back{margin-left:auto;text-decoration:none;font-size:.9rem}.credits-page{max-width:1200px;padding:48px 26px 80px}.credits-page .table-wrap{margin-top:24px}.credits-page table{min-width:760px}.credits-page td:first-child{font-weight:800;width:16%}.credits-page td{font-size:.94rem}.credits-page h1{margin-bottom:14px}.credits-page .card{margin-bottom:20px}@media(max-width:720px){.credits-page{padding:28px 16px 70px}}
+/* Version 2: compact, optional 3D markers with a readable text key. */
+.reference-figure{margin:0;min-width:0}
+.reference-figure .diagram{display:block;max-height:none;height:auto;object-fit:contain}
+.reference-figure figcaption{margin-top:10px}
+.hotspot{display:grid;place-items:center;width:27px;height:27px;min-width:27px;padding:0;border:2px solid #fff;border-radius:50%;background:#0a5268;color:#fff;font-size:12px;font-weight:800;line-height:1;box-shadow:0 2px 9px #0018}
+.hotspot:hover,.hotspot[aria-pressed="true"]{background:var(--yellow);color:#082130}
+.hotspot[data-visible="false"],.model-stage.hide-hotspots .hotspot{display:none}
+.landmark-heading{margin:22px 0 0}
+.landmark-list{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:12px 0;padding:0}
+.landmark-list li{min-width:0}
+.landmark-list button{display:flex;align-items:center;gap:8px;width:100%;min-height:44px;padding:6px 8px;background:#163b4e;color:var(--ink);border:1px solid var(--line);border-radius:8px;text-align:left;font-size:.84rem}
+.landmark-list button:hover,.landmark-list button[aria-pressed="true"]{background:#205a71;border-color:var(--teal)}
+.landmark-number{display:grid;place-items:center;flex:none;width:24px;height:24px;border-radius:50%;background:#0a5268;color:#fff;font-size:.75rem;font-weight:800}
+.landmark-detail{min-height:50px;margin:10px 0 14px;padding:10px 12px;border-left:3px solid var(--teal);background:#123548;font-size:.85rem}
+@media(max-width:600px){.landmark-list{grid-template-columns:1fr}}
+@media print{.landmark-list,.landmark-heading,.landmark-detail{display:none!important}}
+.compartment-layout{display:grid;gap:20px}
+.compartment-layout .reference-figure{max-width:1000px}
+.compartment-layout .card{max-width:1000px}
+.compartment-layout .anatomy-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:720px){.compartment-layout .anatomy-list{grid-template-columns:1fr}}
